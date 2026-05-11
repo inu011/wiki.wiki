@@ -2,7 +2,7 @@ Welcome to the - wiki!
 # python
 | 記事内容 | リンク |
 |------|------|
-|  import  | [[[import]] |
+|  import  | [[import]] |
 |  test    | test test|
 
 
