@@ -1,6 +1,12 @@
 Welcome to the - wiki!
 # python
-test
+| 用語 | 説明 |
+|------|------|
+| DNS  | 名前解決 |
+| TCP  | 信頼性のある通信 |
+
+
+
 # bat
 test
 # powershell
