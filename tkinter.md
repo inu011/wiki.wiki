@@ -43,7 +43,7 @@ root.ラベル名
 <details>
 <summary>コード</summary>
 
-フレーム例  
+フレーム
 
 ```python
 frame = tk.Frame(root, bg="lightblue", bd=2, relief="solid")
@@ -81,7 +81,16 @@ paned.add(right)
 | メッセージ | Message | 複数行の文字列を表示する |
 | キャンバス | Canvas | 図形や描画を行う |
 | ビットマップ | Bitmap | ビットマップを表示する |
+<details>
+<summary>コード</summary>
 
+ラベル
+
+```python
+
+```
+
+</details>
 ---
 
 ### 入力系（ユーザー入力）
