@@ -16,11 +16,5 @@ root.mainloop()
 
 <details>
 <summary>クリックで表示</summary>
-```python
-import sys
-import Tkinter
 
-root = Tkinter.TK()
-root.mainloop()
-```
 </details>
