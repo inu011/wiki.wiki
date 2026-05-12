@@ -40,6 +40,17 @@ root.ラベル名
 | フレーム | Frame | ウィジェットを格納する枠組みを作る |
 | ラベルフレーム | LabelFrame | ラベル付きフレーム |
 | ペインウィンドウ | PanedWindow | ペインウィンドウを作る |
+<details>
+<summary>実際のコード</summary>
+
+フレーム例  
+
+```python
+frame = tk.Frame(root, bg="lightblue", bd=2, relief="solid")
+frame.pack(padx=10, pady=10, fill="both", expand=True)
+```
+
+</details>
 
 ---
 
