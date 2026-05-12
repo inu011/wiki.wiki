@@ -2,7 +2,7 @@ Welcome to the - wiki!
 # python
 | 記事内容 | リンク |
 |------|------|
-|  pythonについて     | [[pythonとは]] |
+|  pythonについて     | [[pythonのインストール]] |
 |  tkinterについて    |  [[tkinter]]   |
 
 
