@@ -41,13 +41,33 @@ root.ラベル名
 | ラベルフレーム | LabelFrame | ラベル付きフレーム |
 | ペインウィンドウ | PanedWindow | ペインウィンドウを作る |
 <details>
-<summary>実際のコード</summary>
+<summary>コード</summary>
 
 フレーム例  
 
 ```python
 frame = tk.Frame(root, bg="lightblue", bd=2, relief="solid")
 frame.pack(padx=10, pady=10, fill="both", expand=True)
+```
+
+ラベルフレーム
+
+```python
+labelframe = tk.LabelFrame(root, text="フレームタイトル", bg="lightyellow", bd=2, relief="solid")
+labelframe.pack(padx=10, pady=10, fill="both", expand=True)
+```
+
+ペイントウインドウ
+
+```python
+paned = tk.PanedWindow(root, orient=tk.HORIZONTAL)
+paned.pack(fill="both", expand=True)
+
+left = tk.Frame(paned, bg="lightblue")
+right = tk.Frame(paned, bg="lightgreen")
+
+paned.add(left)
+paned.add(right)
 ```
 
 </details>
