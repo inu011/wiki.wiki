@@ -2,8 +2,8 @@ Welcome to the - wiki!
 # python
 | 記事内容 | リンク |
 |------|------|
-|  pythonについて  | [[pythonとは]] |
-|  test    | test test|
+|  pythonについて     | [[pythonとは]] |
+|  tkinterについて    |  [[tkinter]]   |
 
 
 
