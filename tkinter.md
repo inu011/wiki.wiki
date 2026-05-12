@@ -10,9 +10,21 @@ PythonでGUIを組み込むことのできるツールキットです
 import sys
 import Tkinter
 
-root = Tkinter.Tk()
-root.mainloop()
+root = Tkinter.Tk()  # アプリのメインウィンドウを作成する
+root.mainloop()      # 画面を表示し続けるループ（ボタン操作などのイベントを待つ）
 ```
+
+#### ウインドウサイズ変更
+```python
+import sys
+import Tkinter
+
+root = Tkinter.Tk()
+root.title(u"×××××××")   # ウインドウ名
+root.geometry("400x300") # ウインドウサイズ
+root.mainloop()          
+```
+
 
 #### ウィジェットの種類
 TkinterではGUIの部品のことをウィジェットと呼びます
