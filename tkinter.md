@@ -7,8 +7,8 @@ PythonでGUIを組み込むことのできるツールキットです
 **※Tは大文字、kは小文字です。**
 #### ウインドウの作成
 ```python
-import sys
-import Tkinter
+import sys           # sysライブラリの読み込み
+import Tkinter       # Tkinterライブラリの読み込み
 
 root = Tkinter.Tk()  # アプリのメインウィンドウを作成する(rootは変数のため変更しても問題ありません)
 root.mainloop()      # 画面を表示し続けるループ（ボタン操作などのイベントを待つ）
