@@ -10,7 +10,7 @@ PythonでGUIを組み込むことのできるツールキットです
 import sys
 import Tkinter
 
-root = Tkinter.Tk()  # アプリのメインウィンドウを作成する
+root = Tkinter.Tk()  # アプリのメインウィンドウを作成する(rootはTkinter.Tk()を格納する変数のため変えても問題ありません)
 root.mainloop()      # 画面を表示し続けるループ（ボタン操作などのイベントを待つ）
 ```
 
