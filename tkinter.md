@@ -43,6 +43,8 @@ root.ラベル名
 <details>
 <summary>コード</summary>
 
+---
+
 フレーム
 
 ```python
@@ -50,13 +52,15 @@ frame = tk.Frame(root, bg="lightblue", bd=2, relief="solid")
 frame.pack(padx=10, pady=10, fill="both", expand=True)
 ```
 
+---
+
 ラベルフレーム
 
 ```python
 labelframe = tk.LabelFrame(root, text="フレームタイトル", bg="lightyellow", bd=2, relief="solid")
 labelframe.pack(padx=10, pady=10, fill="both", expand=True)
 ```
-
+---
 ペイントウインドウ
 
 ```python
@@ -87,7 +91,8 @@ paned.add(right)
 ラベル
 
 ```python
-
+label = tk.Label(root, text="こんにちは")
+label.pack()
 ```
 
 </details>
