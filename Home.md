@@ -15,7 +15,7 @@ Welcome to the - wiki!
 # bat
 - test
 
-# powershell
+# ps1
 - test
 
 # レジストリ
