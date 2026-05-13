@@ -61,16 +61,12 @@ frame = tk.Frame(root, bg="lightblue", bd=2, relief="solid")
 frame.pack(padx=10, pady=10, fill="both", expand=True)
 ```
 
----
-
 ラベルフレーム
 
 ```python
 labelframe = tk.LabelFrame(root, text="フレームタイトル", bg="lightyellow", bd=2, relief="solid")
 labelframe.pack(padx=10, pady=10, fill="both", expand=True)
 ```
-
----
 
 ペイントウインドウ
 
@@ -108,8 +104,6 @@ label = tk.Label(root, text="こんにちは")
 label.pack()
 ```
 
----
-
 メッセージ
 
 ```python
@@ -117,16 +111,12 @@ msg = tk.Message(root, text="長い文章を表示するウィジェット", wid
 msg.pack()
 ```
 
----
-
 ビットマップ
 
 ```python
 label = tk.Label(root, bitmap="info")
 label.pack()
 ```
-
----
 
 </details>
 
@@ -149,8 +139,6 @@ entry = tk.Entry(root)
 entry.pack()
 
 ```
-
----
 
 テキスト
 
@@ -181,8 +169,6 @@ button = tk.Button(root, text="クリック", command=on_click)
 button.pack()
 ```
 
----
-
 ラジオボタン
 
 ```python
@@ -194,8 +180,6 @@ r2 = tk.Radiobutton(root, text="B", variable=var, value="B")
 r1.pack()
 r2.pack()
 ```
-
----
 
 チェックボタン
 
@@ -287,8 +271,6 @@ listbox.pack(side=tk.LEFT, fill=tk.BOTH)
 scrollbar.pack(side=tk.RIGHT, fill=tk.Y)
 ```
 
----
-
 スケール
 
 ```python
@@ -345,7 +327,6 @@ menubar.add_cascade(label="ファイル", menu=file_menu)
 root.config(menu=menubar)
 
 ```
-
 
 メニューボタン
 
