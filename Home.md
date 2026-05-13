@@ -9,10 +9,8 @@ Welcome to the - wiki!
 - [[拡張機能]]
 
 # python
-| 記事内容 | リンク |
-|------|------|
-|  pythonについて     | [[pythonのインストール]] |
-|  tkinterについて    |  [[tkinter]]   |
+- [[pythonのインストール]]  
+- [[tkinter]]  
 
 
 

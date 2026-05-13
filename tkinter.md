@@ -291,7 +291,7 @@ tk.Button(root, text="確認", command=show_value).pack()
 
 ```
 
-スケール向き(orient)一覧
+スケールの向き(orient)一覧
 
 - 横向き：`tk.HORIZONTAL`
 - 縦向き：`tk.VERTICAL `
