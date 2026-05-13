@@ -1,3 +1,5 @@
+[[HOME]]へ
+
 # tkinterとは
 
 PythonでGUIを組み込むことのできるツールキットです  
