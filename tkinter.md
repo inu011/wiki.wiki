@@ -346,7 +346,6 @@ root.config(menu=menubar)
 
 ```
 
----
 
 メニューボタン
 
