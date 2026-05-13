@@ -4,6 +4,7 @@ Welcome to the - wiki!
 
 # VScode
 - [[コード自動保存]]
+- [[拡張機能]]
 
 # python
 | 記事内容 | リンク |
