@@ -1,6 +1,6 @@
 Welcome to the - wiki!  
 # githubソース管理
-- [[vscodeとgithubの連携]]
+- [[GitHubとVScodeの連携]]
 - [[githubソース管理について]]
 
 
