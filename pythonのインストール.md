@@ -9,7 +9,7 @@
   
 1. microsoft storeでpythonと検索  
 2. **python 3.12** を選択し入手 (5/12 現在)
-<img width="600" height="400" alt="スクリーンショット 2026-05-12 112457" src="https://github.com/user-attachments/assets/9fcb203f-ad8e-4eb4-82ca-d61b1f282e1f" />
+<img src="https://github.com/user-attachments/assets/9fcb203f-ad8e-4eb4-82ca-d61b1f282e1f" style="max-width: 600px; width: 100%; height: auto;">
 
 3. vscodeを開きインタープリター選択画面でPython 3.12を選択
 
