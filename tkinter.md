@@ -1,4 +1,4 @@
-[[HOME]]へ
+[[Home]]へ
 
 # tkinterとは
 
