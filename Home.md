@@ -12,9 +12,11 @@ Welcome to the - wiki!
 - [[pythonのインストール]]  
 - [[tkinter]]  
 
-
-
 # bat
-test
+- test
+
 # powershell
-test
+- test
+
+# レジストリ
+- test
