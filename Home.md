@@ -1,6 +1,8 @@
 Welcome to the - wiki!  
 # githubソース管理
+- [[vscodeとgithubの連携]]
 - [[githubソース管理について]]
+
 
 # VScode
 - [[コード自動保存]]
