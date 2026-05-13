@@ -1,4 +1,4 @@
-[[HOME]]へ
+[[Home]]へ
 
 # python環境の作成
 
